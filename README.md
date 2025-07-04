@@ -38,7 +38,7 @@ Este projeto é um sistema web de controle de ponto para funcionários, com aute
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/sistema-ponto.git
+git https://gitlab.com/jose.22.vilhena/acesso-web-ponto.git
 cd sistema-ponto
 ```
 
