@@ -1,0 +1,26 @@
+# Node.js
+node_modules/
+.env
+npm-debug.log
+package-lock.json
+
+# Logs
+logs
+*.log
+*.log.*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editor de código
+.vscode/
+.idea/
+
+# Arquivos temporários
+*.tmp
+*.swp
+
+# Arquivos gerados
+dist/
+build/
