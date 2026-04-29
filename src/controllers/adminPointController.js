@@ -157,5 +157,4 @@ module.exports = {
   deletarBatida,
   listarHorasTrabalhadas,
   listarHorasAtivosNoMes
-  // outras funções...
 };
